@@ -10,6 +10,7 @@ function App() {
         fontFamily: "Arial"
       }}
     >
+    </div>
       <h1 style={{ color: "red" }}>Product Showcase</h1>
       <div
         style={{
